@@ -1,7 +1,5 @@
-
 参考这个提示词，之后生成几个不同[food item]主题的提示词 参考提示词：
 A mouth-watering [food item] captured flying mid-air in a dramatic 1:1 frame — each ingredient suspended with hyper-realistic textures, glossy highlights, and floating crumbs. Exploding herbs, seasoning flakes, and dripping sauces enhance the motion. HDR cinematic lighting, studio shadows, steam wisps, and glowing particles fill the scene. Velvet dark background, macro lens, 8K food photography — a surreal and delicious visual masterpiece.
-
 
 好的，根据你提供的参考提示词，我为你生成了几个不同[food item]主题的提示词，同样强调动态、超现实感和精致细节：
 
@@ -27,7 +25,6 @@ A mouth-watering **Sushi** captured flying mid-air in a dramatic 1:1 frame — e
 
 **你可以根据需要将 [food item] 替换成任何你想要的主题食物。** 这些提示词都遵循了原模板的结构和强调点，只是将具体的食物名称及其可能伴随的“爆炸”或“滴落”元素进行了替换。
 
-
 好的，没问题！继续生成几个不同 [food item] 主题的提示词，同样保持动态、超现实感和精致细节的风格：
 
 **示例 6：主题 - 炸鸡 (Fried Chicken)**
@@ -51,7 +48,6 @@ A mouth-watering **Soup** with ingredients captured flying mid-air in a dramatic
 A mouth-watering **Kebab** skewer captured flying mid-air in a dramatic 1:1 frame — each meat and vegetable piece suspended with hyper-realistic charred textures, glossy highlights, and floating spice grains. Exploding onion slices, bell pepper chunks, and dripping marinate enhance the motion. HDR cinematic lighting, smoky studio shadows, wisps of grill smoke, and glowing embers fill the scene. Dark grill grate background, macro lens, 8K food photography — a sizzling and flavorful visual masterpiece. (这里加入了烧烤特有的元素)
 
 继续！告诉我你有什么特别想要尝试的主题食物，我可以为你量身定制提示词。
-
 
 好的，我们继续！以下是另外几个不同 [food item] 主题的提示词，保持相同的动态、超现实和细节风格：
 

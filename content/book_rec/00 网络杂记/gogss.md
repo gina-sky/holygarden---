@@ -1,4 +1,3 @@
-
 ```
     set $is_get_request 0;
 
@@ -15,7 +14,7 @@ location ~ ^/user/(login|sign_up|forgot_password|reset_password) {
 	# GET请求重定向到/gogs路径
 	return 301 $scheme://$host/gogss$request_uri$is_args$args;
 	}
-	
+
 	# 非GET请求直接代理到后端(保留POST数据)
 	proxy_pass http://127.0.0.1:3000;
 	proxy_set_header Host $host;
@@ -36,7 +35,7 @@ location ~ ^/user/(login|sign_up|forgot_password|reset_password) {
 	# GET请求重定向到/gogs路径
 	return 301 $scheme://$host/gogss$request_uri$is_args$args;
 	}
-	
+
 	# 非GET请求直接代理到后端(保留POST数据)
 	proxy_pass http://127.0.0.1:3000;
 	proxy_set_header Host $host;
